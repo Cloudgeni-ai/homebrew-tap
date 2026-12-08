@@ -3,8 +3,8 @@
 # tap, so `brew install --cask cloudgeni-ai/tap/opengeni` installs the newest
 # release. The app updates itself afterwards.
 cask "opengeni" do
-  version "0.1.37"
-  sha256 "f2855b6eb9f43be4f5db485f0c2a972be5af671021a2aa350206a3c168085624"
+  version "0.1.38"
+  sha256 "c754c57e7a817e107d6aaeb06da08a5f2de085647175a671cd5b68b96e1cda76"
 
   url "https://github.com/Cloudgeni-ai/opengeni/releases/download/desktop-v#{version}/Opengeni-#{version}-mac.dmg"
   name "Opengeni"
